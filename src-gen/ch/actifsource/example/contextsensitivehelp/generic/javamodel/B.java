@@ -24,6 +24,10 @@ public class B extends DynamicResource implements IB {
     super(IB.TYPE_ID);
   }
   
+  public B(ch.actifsource.core.Resource resource) {
+    super(resource, IB.TYPE_ID);
+  }
+  
   public B(IDynamicResourceRepository resourceRepository, ch.actifsource.core.Resource resource) {
     super(resourceRepository, resource, IB.TYPE_ID);
   }
@@ -61,4 +65,4 @@ public class B extends DynamicResource implements IB {
   }
 
 }
-/* Actifsource ID=[4d723cb5-db37-11de-82b8-17be2e034a3b,17fe6a3d-945d-11ea-b3a6-d17cd8d6e816,Bddg0L3aNEzHmsnew59MdO28ABw=] */
+/* Actifsource ID=[4d723cb5-db37-11de-82b8-17be2e034a3b,17fe6a3d-945d-11ea-b3a6-d17cd8d6e816,ifeINjSoJvrsNAS3gkpldFUW5N8=] */
